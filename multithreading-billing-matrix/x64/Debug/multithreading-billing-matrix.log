@@ -1,0 +1,4 @@
+﻿  multithreading-billing-matrix.cpp
+C:\Users\Qceknoyo\Desktop\ВУЗ\4 семестр\ОС\4 лаба\4 лабораторная работа потоки\multithreading-billing-matrix\multithreading-billing-matrix\multithreading-billing-matrix.cpp(132,48): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+C:\Users\Qceknoyo\Desktop\ВУЗ\4 семестр\ОС\4 лаба\4 лабораторная работа потоки\multithreading-billing-matrix\multithreading-billing-matrix\multithreading-billing-matrix.cpp(390,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  multithreading-billing-matrix.vcxproj -> C:\Users\Qceknoyo\Desktop\ВУЗ\4 семестр\ОС\4 лаба\4 лабораторная работа потоки\multithreading-billing-matrix\x64\Debug\multithreading-billing-matrix.exe

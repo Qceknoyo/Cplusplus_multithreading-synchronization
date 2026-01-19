@@ -1,0 +1,37 @@
+# Visual Studio
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.sdf
+*.db
+
+# Build directories
+Debug/
+Release/
+x64/
+*.exe
+*.ilk
+*.pdb
+*.obj
+*.log
+*.tlog
+*.idb
+*.ipch
+*.recipe
+*.lastbuildstate
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compiled files
+*.out
+*.app
+*.o
+*.obj
+
+# IDE
+.vscode/
